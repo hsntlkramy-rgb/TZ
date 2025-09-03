@@ -1,0 +1,10 @@
+{
+  "android": {
+    "package": "com.munir2000.lastuodate"
+  },
+  "extra": {
+    "eas": {
+      "projectId": "eae99b7e-d775-4452-9ad6-9b6763fa68b0"
+    }
+  }
+}

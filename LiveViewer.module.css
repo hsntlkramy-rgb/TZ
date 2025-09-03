@@ -1,0 +1,152 @@
+.liveContainer {
+  background: #000;
+  min-height: 100vh;
+  width: 100vw;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.topBar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 48px;
+  background: rgba(20, 20, 20, 0.95);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 100;
+  padding: 0 16px;
+  box-sizing: border-box;
+}
+.time {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #fff;
+}
+.viewerInfo {
+  display: flex;
+  align-items: center;
+  background: #23232a;
+  border-radius: 18px;
+  padding: 4px 12px;
+  gap: 6px;
+  font-size: 0.95rem;
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+}
+.eyeIcon {
+  font-size: 1.1rem;
+}
+.viewerCount {
+  font-weight: bold;
+  margin: 0 2px;
+}
+.viewerText {
+  font-size: 0.92rem;
+  color: #bbb;
+  margin-right: 6px;
+}
+.avatarCircle {
+  background: #5095d5;
+  color: #fff;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.95rem;
+  font-weight: bold;
+  margin-left: 6px;
+}
+.closeBtn {
+  background: #23232a;
+  color: #fff;
+  font-size: 1.5rem;
+  cursor: pointer;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s, color 0.2s;
+  border: 2px solid #facc15;
+}
+.closeBtn:hover {
+  background: #facc15;
+  color: #23232a;
+}
+
+.videoArea {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 48px;
+  margin-bottom: 90px;
+  position: relative;
+}
+.video {
+  width: 100vw;
+  height: calc(100vh - 138px);
+  object-fit: cover;
+  background: #111;
+  border-radius: 0;
+  display: block;
+}
+
+.bottomNavBar {
+  position: fixed;
+  left: 50%;
+  bottom: 16px;
+  transform: translateX(-50%);
+  background: rgba(30, 30, 40, 0.92);
+  border-radius: 32px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.25);
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 10px 22px;
+  z-index: 101;
+}
+.navBtn, .navBtnActive {
+  background: none;
+  border: none;
+  color: #bbb;
+  font-size: 1.7rem;
+  padding: 6px 8px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background 0.18s, color 0.18s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.navBtnActive {
+  color: #facc15;
+  background: #23232a;
+}
+.navBtn:hover {
+  background: #23232a;
+  color: #fff;
+}
+
+@media (max-width: 600px) {
+  .liveContainer {
+    max-width: 100vw;
+  }
+  .topBar, .videoArea, .bottomNavBar {
+    max-width: 100vw;
+  }
+  .video {
+    max-width: 100vw;
+    height: calc(100vh - 138px);
+  }
+} 
